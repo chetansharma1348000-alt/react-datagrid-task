@@ -21,55 +21,63 @@ function CustomerGrid() {
   const [segment, setSegment] = useState("All");
 
   const rows = useMemo(() => {
-  return customers.filter((item) => {
-    const searchText = search.toLowerCase();
+    return customers.filter((item) => {
+      const searchText = search.toLowerCase();
 
-    const matchSearch =
-      item.customer.toLowerCase().includes(searchText) ||
-      item.lastSeen.toLowerCase().includes(searchText) ||
-      item.orders.toString().includes(searchText) ||
-      item.totalSpent.toString().includes(searchText) ||
-      item.latestPurchase.toLowerCase().includes(searchText) ||
-      item.segment.toLowerCase().includes(searchText) ||
-      (item.news ? "yes" : "no").includes(searchText);
+      const searchableText = [
+        item.customer,
+        item.lastSeen,
+        item.orders,
+        item.totalSpent,
+        item.totalSpent.toFixed
+          ? item.totalSpent.toFixed(2)
+          : item.totalSpent,
+        item.latestPurchase,
+        item.segment,
+        item.news ? "yes" : "no",
+      ]
+        .join(" ")
+        .toLowerCase();
 
-    const matchSegment =
-      segment === "All" || item.segment === segment;
+      const matchSearch = searchableText.includes(searchText);
 
-    return matchSearch && matchSegment;
-  });
-}, [search, segment]);
-    const columns = [
+      const matchSegment =
+        segment === "All" || item.segment === segment;
+
+      return matchSearch && matchSegment;
+    });
+  }, [search, segment]);
+
+  const columns = [
     {
-    
-  field: "customer",
-  headerName: "Customer",
-  flex: 1.5,
-  renderCell: (params) => (
-    <Box
-      sx={{
-        display: "flex",
-        alignItems: "center",
-        gap: 1,
-        height: "100%",
-      }}
-    >
-      <Avatar
-        src={params.row.avatar}
-        alt={params.row.customer}
-        sx={{ width: 32, height: 32 }}
-      />
+      field: "customer",
+      headerName: "Customer",
+      flex: 1.5,
+      renderCell: (params) => (
+        <Box
+          sx={{
+            display: "flex",
+            alignItems: "center",
+            gap: 1,
+            height: "100%",
+          }}
+        >
+          <Avatar
+            src={params.row.avatar}
+            alt={params.row.customer}
+            sx={{ width: 32, height: 32 }}
+          />
 
-      <span
-        style={{
-          color: "#1976d2",
-          fontWeight: 500,
-        }}
-      >
-        {params.row.customer}
-      </span>
-    </Box>
-  ),
+          <span
+            style={{
+              color: "#1976d2",
+              fontWeight: 500,
+            }}
+          >
+            {params.row.customer}
+          </span>
+        </Box>
+      ),
     },
 
     {
@@ -90,7 +98,7 @@ function CustomerGrid() {
       headerName: "Total Spent",
       width: 150,
       renderCell: (params) => (
-        <strong>£{params.row.totalSpent.toFixed(2)}</strong>
+        <strong>£{Number(params.row.totalSpent).toFixed(2)}</strong>
       ),
     },
 
@@ -131,7 +139,8 @@ function CustomerGrid() {
         ) : null,
     },
   ];
-    return (
+
+  return (
     <Box sx={{ p: 3 }}>
       <Box
         sx={{
@@ -152,6 +161,7 @@ function CustomerGrid() {
 
         <FormControl size="small" sx={{ width: 180 }}>
           <InputLabel>Segment</InputLabel>
+
           <Select
             value={segment}
             label="Segment"
