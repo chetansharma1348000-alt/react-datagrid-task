@@ -27,7 +27,7 @@
     "avatar": "https://i.pravatar.cc/150?img=3",
     "lastSeen": "09/08/2020",
     "orders": 0,
-    "totalSpent": 0,
+    "totalSpent": 0.00,
     "latestPurchase": "15/07/2020 11:20:45",
     "news": true,
     "segment": ""
@@ -38,7 +38,7 @@
     "avatar": "https://i.pravatar.cc/150?img=4",
     "lastSeen": "09/08/2020",
     "orders": 0,
-    "totalSpent": 0,
+    "totalSpent": 0.00,
     "latestPurchase": "",
     "news": true,
     "segment": ""
@@ -49,7 +49,7 @@
     "avatar": "https://i.pravatar.cc/150?img=5",
     "lastSeen": "09/08/2020",
     "orders": 0,
-    "totalSpent": 0,
+    "totalSpent": 0.00,
     "latestPurchase": "20/07/2020 14:18:36",
     "news": true,
     "segment": ""
@@ -71,7 +71,7 @@
     "avatar": "https://i.pravatar.cc/150?img=7",
     "lastSeen": "08/08/2020",
     "orders": 0,
-    "totalSpent": 0,
+    "totalSpent": 0.00,
     "latestPurchase": "22/07/2020 16:30:20",
     "news": true,
     "segment": ""
@@ -82,7 +82,7 @@
     "avatar": "https://i.pravatar.cc/150?img=8",
     "lastSeen": "08/08/2020",
     "orders": 0,
-    "totalSpent": 0,
+    "totalSpent": 0.00,
     "latestPurchase": "24/07/2020 12:10:15",
     "news": true,
     "segment": ""
@@ -93,7 +93,7 @@
     "avatar": "https://i.pravatar.cc/150?img=9",
     "lastSeen": "08/08/2020",
     "orders": 0,
-    "totalSpent": 0,
+    "totalSpent": 0.00,
     "latestPurchase": "26/07/2020 08:55:40",
     "news": true,
     "segment": ""
@@ -104,7 +104,7 @@
     "avatar": "https://i.pravatar.cc/150?img=10",
     "lastSeen": "08/08/2020",
     "orders": 0,
-    "totalSpent": 0,
+    "totalSpent": 0.00,
     "latestPurchase": "28/07/2020 17:25:10",
     "news": true,
     "segment": ""
@@ -115,7 +115,7 @@
     "avatar": "https://i.pravatar.cc/150?img=11",
     "lastSeen": "08/08/2020",
     "orders": 0,
-    "totalSpent": 0,
+    "totalSpent": 0.00,
     "latestPurchase": "",
     "news": true,
     "segment": "Regular"
@@ -126,7 +126,7 @@
     "avatar": "https://i.pravatar.cc/150?img=12",
     "lastSeen": "08/08/2020",
     "orders": 0,
-    "totalSpent": 0,
+    "totalSpent": 0.00,
     "latestPurchase": "01/08/2020 10:15:30",
     "news": true,
     "segment": ""
