@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "customer": "Branson Weimann",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "lastSeen": "09/08/2020",
+    "orders": 2,
+    "totalSpent": 295.31,
+    "latestPurchase": "27/11/2019 13:12:25",
+    "news": true,
+    "segment": "Regular"
+  },
+  {
+    "id": 2,
+    "customer": "Anna Bruen",
+    "avatar": "https://i.pravatar.cc/150?img=2",
+    "lastSeen": "09/08/2020",
+    "orders": 3,
+    "totalSpent": 647.91,
+    "latestPurchase": "07/06/2020 07:48:18",
+    "news": false,
+    "segment": "VIP"
+  },
+  {
+    "id": 3,
+    "customer": "Gudrun Tromp",
+    "avatar": "https://i.pravatar.cc/150?img=3",
+    "lastSeen": "09/08/2020",
+    "orders": 0,
+    "totalSpent": 0,
+    "latestPurchase": "15/07/2020 11:20:45",
+    "news": true,
+    "segment": ""
+  },
+  {
+    "id": 4,
+    "customer": "Florencio Roob",
+    "avatar": "https://i.pravatar.cc/150?img=4",
+    "lastSeen": "09/08/2020",
+    "orders": 0,
+    "totalSpent": 0,
+    "latestPurchase": "",
+    "news": true,
+    "segment": ""
+  },
+  {
+    "id": 5,
+    "customer": "Maddison Torp",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "lastSeen": "09/08/2020",
+    "orders": 0,
+    "totalSpent": 0,
+    "latestPurchase": "20/07/2020 14:18:36",
+    "news": true,
+    "segment": ""
+  },
+  {
+    "id": 6,
+    "customer": "Rashawn Beer",
+    "avatar": "https://i.pravatar.cc/150?img=6",
+    "lastSeen": "09/08/2020",
+    "orders": 3,
+    "totalSpent": 693.50,
+    "latestPurchase": "",
+    "news": true,
+    "segment": ""
+  },
+  {
+    "id": 7,
+    "customer": "Beth Hilll",
+    "avatar": "https://i.pravatar.cc/150?img=7",
+    "lastSeen": "08/08/2020",
+    "orders": 0,
+    "totalSpent": 0,
+    "latestPurchase": "22/07/2020 16:30:20",
+    "news": true,
+    "segment": ""
+  },
+  {
+    "id": 8,
+    "customer": "Brandyn Hoeger",
+    "avatar": "https://i.pravatar.cc/150?img=8",
+    "lastSeen": "08/08/2020",
+    "orders": 0,
+    "totalSpent": 0,
+    "latestPurchase": "24/07/2020 12:10:15",
+    "news": true,
+    "segment": ""
+  },
+  {
+    "id": 9,
+    "customer": "Rey Schuster",
+    "avatar": "https://i.pravatar.cc/150?img=9",
+    "lastSeen": "08/08/2020",
+    "orders": 0,
+    "totalSpent": 0,
+    "latestPurchase": "26/07/2020 08:55:40",
+    "news": true,
+    "segment": ""
+  },
+  {
+    "id": 10,
+    "customer": "Jakob Armstrong",
+    "avatar": "https://i.pravatar.cc/150?img=10",
+    "lastSeen": "08/08/2020",
+    "orders": 0,
+    "totalSpent": 0,
+    "latestPurchase": "28/07/2020 17:25:10",
+    "news": true,
+    "segment": ""
+  },
+  {
+    "id": 11,
+    "customer": "Janae Glover",
+    "avatar": "https://i.pravatar.cc/150?img=11",
+    "lastSeen": "08/08/2020",
+    "orders": 0,
+    "totalSpent": 0,
+    "latestPurchase": "",
+    "news": true,
+    "segment": "Regular"
+  },
+  {
+    "id": 12,
+    "customer": "Dina Tillman",
+    "avatar": "https://i.pravatar.cc/150?img=12",
+    "lastSeen": "08/08/2020",
+    "orders": 0,
+    "totalSpent": 0,
+    "latestPurchase": "01/08/2020 10:15:30",
+    "news": true,
+    "segment": ""
+  }
+]      
