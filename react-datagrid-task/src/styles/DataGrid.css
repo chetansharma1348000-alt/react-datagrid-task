@@ -1,33 +1,52 @@
+body {
+  margin: 0;
+  background: #f5f7fb;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
 .container {
   width: 95%;
   margin: 30px auto;
-  background: #ffffff;
-  padding: 20px;
-  border-radius: 10px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
-.container h2 {
-  margin-bottom: 20px;
-  color: #333;
-  font-size: 28px;
-  font-weight: 600;
+.container h1 {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 700;
+  color: #222;
+}
+
+.container p {
+  margin: 8px 0 25px;
+  color: #666;
+  font-size: 15px;
 }
 
 .MuiDataGrid-root {
   border: none !important;
-  border-radius: 10px !important;
+  border-radius: 12px !important;
   font-size: 14px;
 }
 
 .MuiDataGrid-columnHeaders {
-  background-color: #f5f5f5 !important;
+  background: #f7f7f7 !important;
   font-weight: bold;
-  font-size: 15px;
 }
 
 .MuiDataGrid-columnHeaderTitle {
-  font-weight: 600 !important;
+  font-weight: 700 !important;
+}
+
+.MuiDataGrid-columnSeparator {
+  display: none;
+}
+
+.MuiDataGrid-row:hover {
+  background: #fafafa;
 }
 
 .MuiDataGrid-cell {
@@ -35,43 +54,18 @@
   align-items: center;
 }
 
-.MuiDataGrid-row:hover {
-  background-color: #f8f9fb;
+.MuiAvatar-root {
+  width: 34px !important;
+  height: 34px !important;
+}
+
+.MuiChip-root {
+  border-radius: 18px !important;
+  font-weight: 600 !important;
 }
 
 .MuiCheckbox-root {
   color: #1976d2 !important;
-}
-
-.MuiChip-root {
-  border-radius: 20px !important;
-  font-weight: 500;
-}
-
-.MuiAvatar-root {
-  width: 36px !important;
-  height: 36px !important;
-}
-
-.MuiDataGrid-footerContainer {
-  border-top: 1px solid #e0e0e0;
-}
-
-.MuiDataGrid-toolbarContainer {
-  padding: 10px;
-}
-
-.MuiDataGrid-columnSeparator {
-  display: none;
-}
-
-.MuiDataGrid-columnHeader:focus,
-.MuiDataGrid-cell:focus {
-  outline: none !important;
-}
-
-.MuiDataGrid-virtualScroller {
-  background: #fff;
 }
 
 .MuiDataGrid-row {
@@ -80,10 +74,8 @@
 
 .MuiDataGrid-cell {
   min-height: 60px !important;
-  line-height: 60px !important;
 }
 
 .MuiDataGrid-columnHeaders {
   min-height: 56px !important;
-  line-height: 56px !important;
 }
