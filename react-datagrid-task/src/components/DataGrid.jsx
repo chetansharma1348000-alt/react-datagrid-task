@@ -21,17 +21,24 @@ function CustomerGrid() {
   const [segment, setSegment] = useState("All");
 
   const rows = useMemo(() => {
-    return customers.filter((item) => {
-      const matchSearch = item.customer
-        .toLowerCase()
-        .includes(search.toLowerCase());
+  return customers.filter((item) => {
+    const searchText = search.toLowerCase();
 
-      const matchSegment =
-        segment === "All" || item.segment === segment;
+    const matchSearch =
+      item.customer.toLowerCase().includes(searchText) ||
+      item.lastSeen.toLowerCase().includes(searchText) ||
+      item.orders.toString().includes(searchText) ||
+      item.totalSpent.toString().includes(searchText) ||
+      item.latestPurchase.toLowerCase().includes(searchText) ||
+      item.segment.toLowerCase().includes(searchText) ||
+      (item.news ? "yes" : "no").includes(searchText);
 
-      return matchSearch && matchSegment;
-    });
-  }, [search, segment]);
+    const matchSegment =
+      segment === "All" || item.segment === segment;
+
+    return matchSearch && matchSegment;
+  });
+}, [search, segment]);
     const columns = [
     {
     
